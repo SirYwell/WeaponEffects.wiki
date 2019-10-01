@@ -1,6 +1,9 @@
 All available commands are listed and explained here.
 
-# `/weaponeffects add <type> <duration> [amplifier] [ambient] [particles] [icon]`
+`<arg>` means that `arg` is a required argument.
+`[arg]` means that `arg` is an optional argument. 
+
+### `/weaponeffects add <type> <duration> [amplifier] [ambient] [particles] [icon]`
 
 Adds the specific effect to the item in your hand.
 * `type`: The name of the effect type.
@@ -10,16 +13,16 @@ Adds the specific effect to the item in your hand.
 * `particles`: Whether the effect should produces particles.
 * `icon`: Whether the icon of the effect is shown to the player.
 
-# `/weaponeffects help [search]`
+### `/weaponeffects help [search]`
 
 Shows help related to the command.
 * `search`: A specific topic you're looking for (e.g. `add`).
 
-# `/weaponeffects remove <type>`
+### `/weaponeffects remove <type>`
 
 Removes the specified effect from the item in your hand.
 * `type`: The name effect of the effect type to remove.
 
-# `/weaponeffects removeall`
+### `/weaponeffects removeall`
 
 Removes all effects from the item in your hand.
