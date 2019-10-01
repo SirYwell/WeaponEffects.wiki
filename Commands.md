@@ -1,7 +1,11 @@
 All available commands are listed and explained here.
 
 `<arg>` means that `arg` is a required argument.
-`[arg]` means that `arg` is an optional argument. 
+
+`[arg]` means that `arg` is an optional argument.
+
+
+Permissions for commands are `weaponeffects.command.<sub>` where `sub` is a sub-command like `add`.
 
 #### `/weaponeffects add <type> <duration> [amplifier] [ambient] [particles] [icon]`
 
